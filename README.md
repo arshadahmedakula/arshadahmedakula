@@ -20,7 +20,7 @@ Currently focusing on strengthening my skills in DevOps, Cloud Engineering, Infr
 | Orchestration | Kubernetes |
 | Infrastructure as Code | Terraform |
 | Scripting | Bash, Python |
-| CI/CD | Jenkins, GitHub Actions |
+| CI/CD | Jenkins, Gitlab, GitHub Actions |
 | Monitoring | Prometheus, Grafana |
 
 ---
