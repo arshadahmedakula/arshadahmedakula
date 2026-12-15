@@ -1,16 +1,61 @@
-## Hi there 👋
 
-<!--
-**arshadahmedakula/arshadahmedakula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Arshad Ahmed Akula 👋
 
-Here are some ideas to get you started:
+### CloudOps Engineer | AWS | DevOps | Cloud Infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a CloudOps professional interested in building, automating, and managing reliable cloud infrastructure.
+
+Currently focusing on strengthening my skills in DevOps, Cloud Engineering, Infrastructure as Code, Containerization, and CI/CD.
+
+---
+
+### 🚀 Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Cloud | AWS |
+| Operating Systems | Linux, Windows |
+| Version Control | Git, GitHub |
+| Containers | Docker |
+| Orchestration | Kubernetes |
+| Infrastructure as Code | Terraform |
+| Scripting | Bash, Python |
+| CI/CD | Jenkins, GitHub Actions |
+| Monitoring | Prometheus, Grafana |
+
+---
+
+### 🎯 Currently Learning
+
+- Advanced AWS Cloud Architecture
+- Terraform and Infrastructure as Code
+- Kubernetes Administration
+- Jenkins and CI/CD Automation
+- Monitoring and Observability
+- DevSecOps Practices
+
+---
+
+### 🛠️ What I'm Working Towards
+
+- Building real-world AWS infrastructure projects.
+- Automating infrastructure provisioning using Terraform.
+- Deploying containerized applications using Docker and Kubernetes.
+- Implementing end-to-end CI/CD pipelines.
+- Developing production-ready CloudOps and DevOps solutions.
+
+---
+
+### 📌 Featured Projects
+
+My hands-on projects and technical implementations will be showcased here as I build and document them.
+
+---
+
+### 🤝 Connect With Me
+
+- GitHub: [@arshadahmedakula](https://github.com/arshadahmedakula)
+
+---
+
+⭐ Always learning, building, and improving!
